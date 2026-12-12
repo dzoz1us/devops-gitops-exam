@@ -129,6 +129,7 @@ data:
     apiVersion: 1
     datasources:
       - name: Prometheus
+        uid: prometheus
         type: prometheus
         access: proxy
         url: http://prometheus:9090
@@ -168,7 +169,7 @@ data:
           "type": "timeseries",
           "datasource": {
             "type": "prometheus",
-            "uid": "PBFA97CFB590B2093"
+            "uid": "prometheus"
           },
           "gridPos": {
             "h": 9,
@@ -203,7 +204,7 @@ data:
           "type": "timeseries",
           "datasource": {
             "type": "prometheus",
-            "uid": "PBFA97CFB590B2093"
+            "uid": "prometheus"
           },
           "gridPos": {
             "h": 9,
